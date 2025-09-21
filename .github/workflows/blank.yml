@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JMF Veículos</title>
+  <style>
+    body { margin:0; font-family:Arial, sans-serif; background:#f8f8f8; color:#333; }
+    header { background:#111; color:#fff; padding:20px; text-align:center; }
+    header h1 { margin:0; font-size:28px; }
+    nav { background:#333; display:flex; justify-content:center; }
+    nav a { color:#fff; padding:14px 20px; text-decoration:none; }
+    nav a:hover { background:#444; }
+    .container { width:90%; max-width:1100px; margin:auto; padding:20px; }
+    .hero { background:#eee; padding:40px; text-align:center; border-radius:8px; margin-bottom:30px; }
+    .hero h2 { margin:0 0 10px; }
+    .carros { display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:20px; }
+    .card { background:#fff; border-radius:8px; box-shadow:0 2px 6px rgba(0,0,0,0.1); padding:15px; }
+    .card img { width:100%; border-radius:8px; }
+    .card h3 { margin:10px 0 5px; }
+    .card p { margin:5px 0; font-size:14px; }
+    .preco { color:#d32f2f; font-weight:bold; font-size:16px; }
+    footer { background:#111; color:#fff; text-align:center; padding:15px; margin-top:30px; }
+    .btn { display:inline-block; padding:10px 15px; background:#d32f2f; color:#fff; border-radius:5px; text-decoration:none; }
+    .btn:hover { background:#b71c1c; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🚗 JMF Veículos</h1>
+    <p>Qualidade e confiança em cada negócio</p>
+  </header>
+
+  <nav>
+    <a href="#estoque">Estoque</a>
+    <a href="#sobre">Sobre nós</a>
+    <a href="#contato">Contato</a>
+  </nav>
+
+  <div class="container">
+    <section class="hero">
+      <h2>Bem-vindo à JMF Veículos!</h2>
+      <p>Carros revisados, garantia e os melhores preços para você.</p>
+      <a href="#estoque" class="btn">Ver estoque</a>
+    </section>
+
+    <section id="estoque">
+      <h2>🚘 Nosso Estoque</h2>
+      <div class="carros">
+        <div class="card">
+          <img src="https://via.placeholder.com/400x250" alt="Strada 2018">
+          <h3>Strada Cabine Simples Hard Working 1.4 2018</h3>
+          <p>- Bancos em couro<br>- Pneus novos<br>- Revisada e pronta</p>
+          <p class="preco">R$ 55.900</p>
+        </div>
+        <div class="card">
+          <img src="https://via.placeholder.com/400x250" alt="Hilux SRX 2021">
+          <h3>Hilux SRX 2021</h3>
+          <p>- Completa<br>- Multimídia<br>- Revisada</p>
+          <p class="preco">R$ 210.000</p>
+        </div>
+        <div class="card">
+          <img src="https://via.placeholder.com/400x250" alt="Honda 125cc">
+          <h3>Honda FAN KS 125cc 2013</h3>
+          <p>- Econômica<br>- Revisada<br>- Documentação em dia</p>
+          <p class="preco">R$ 7.500</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre" style="margin-top:40px;">
+      <h2>ℹ️ Sobre Nós</h2>
+      <p>Na JMF Veículos trabalhamos com transparência e compromisso, oferecendo os melhores carros seminovos e zero km da região.</p>
+    </section>
+
+    <section id="contato" style="margin-top:40px;">
+      <h2>📞 Contato</h2>
+      <p><b>Endereço:</b> Rua Exemplo, nº 123 – Pacajus – CE</p>
+      <p><b>WhatsApp:</b> (85) 9 9999-9999</p>
+      <p><b>Email:</b> contato@jmfveiculos.com</p>
+      <a href="https://wa.me/5585999999999" target="_blank" class="btn">Chamar no WhatsApp</a>
+    </section>
+  </div>
+
+  <footer>
+    © 2025 – JMF Veículos | Todos os direitos reservados
+  </footer>
+</body>
+</html>
